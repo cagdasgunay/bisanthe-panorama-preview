@@ -1,0 +1,2 @@
+# bisanthe-panorama-preview
+Deneme
